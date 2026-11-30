@@ -111,10 +111,10 @@ flowchart LR
 
 ## 怎么拿到
 
-加入知识星球 **ai凿万物**（扫下面的二维码，或打开 https://t.zsxq.com/rFCJT）。客户端下载链接在星球的「自研视频剪辑素材库 · 客户端」那条帖子里，激活码私信星主领取；用的时候有问题也在星球里问。
+加入知识星球 **ai凿万物**：**用微信**扫下面的二维码（知识星球的加入页只能在微信里打开，手机相机和浏览器扫出来是空白；在电脑上可以把链接 https://t.zsxq.com/rFCJT 发到微信里点开）。客户端下载链接在星球的「自研视频剪辑素材库 · 客户端」那条帖子里，激活码私信星主领取；用的时候有问题也在星球里问。
 
 <p align="center">
-  <a href="https://t.zsxq.com/rFCJT"><img src="assets/zsxq-qr.png" alt="知识星球 ai凿万物，扫码加入" width="260"></a>
+  <a href="https://t.zsxq.com/rFCJT"><img src="assets/zsxq-qr.png" alt="知识星球 ai凿万物，微信扫一扫加入" width="300"></a>
 </p>
 
 拿到之后三步：
