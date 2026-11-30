@@ -7,7 +7,7 @@
   <img alt="支持 MCP" src="https://img.shields.io/badge/MCP-Claude%20Code%20%C2%B7%20WorkBuddy-e85ec0?style=flat-square&labelColor=141922">
   <img alt="素材 41,651" src="https://img.shields.io/badge/%E7%B4%A0%E6%9D%90-41%2C651-f3d43b?style=flat-square&labelColor=141922">
   <img alt="每天同步" src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-%E6%AF%8F%E5%A4%A9%E5%90%8C%E6%AD%A5-35d0d6?style=flat-square&labelColor=141922">
-  <a href="#怎么拿到"><img alt="QQ 群 1107448" src="https://img.shields.io/badge/QQ%E7%BE%A4-1107448-4fd27a?style=flat-square&labelColor=141922"></a>
+  <a href="https://t.zsxq.com/rFCJT"><img alt="知识星球 ai凿万物" src="https://img.shields.io/badge/%E7%9F%A5%E8%AF%86%E6%98%9F%E7%90%83-ai%E5%87%BF%E4%B8%87%E7%89%A9-4fd27a?style=flat-square&labelColor=141922"></a>
 </p>
 
 <p align="center"><b>跟 AI 说一句话，它挑转场、特效、字幕花字和音效，渲染在你的画面上，剪好交给你。</b></p>
@@ -16,7 +16,7 @@
   <a href="#能干什么">能干什么</a> ·
   <a href="#看一眼">看一眼</a> ·
   <a href="#需要什么">需要什么</a> ·
-  <a href="#怎么拿到">加群获取</a> ·
+  <a href="#怎么拿到">加入星球获取</a> ·
   <a href="#常见问题">常见问题</a>
 </p>
 
@@ -111,10 +111,10 @@ flowchart LR
 
 ## 怎么拿到
 
-加 QQ 群 **video-fx**（群号 **1107448**），客户端包和激活码都在群里拿，用的时候有问题也在群里问。
+加入知识星球 **ai凿万物**（扫下面的二维码，或打开 https://t.zsxq.com/rFCJT）。客户端下载链接在星球的「自研视频剪辑素材库 · 客户端」那条帖子里，激活码私信星主领取；用的时候有问题也在星球里问。
 
 <p align="center">
-  <img src="assets/qq-group.png" alt="QQ 群 video-fx，群号 1107448，扫一扫二维码加入群聊" width="260">
+  <a href="https://t.zsxq.com/rFCJT"><img src="assets/zsxq-qr.png" alt="知识星球 ai凿万物，扫码加入" width="260"></a>
 </p>
 
 拿到之后三步：
